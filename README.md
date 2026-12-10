@@ -19,10 +19,10 @@ REA는 **Reverse Engineering Anything**의 약자다. 특정 앱 하나의 이�
 | 게임·퍼즐 역공학 | [프로젝트 문서 열기](https://github.com/vullmoon10/REA-projects/blob/planning/rea-designs/docs/GAME_PROTOTYPES.md) |
 | 체스형 게임 / 쇼다운 | [프로젝트 문서 열기](https://github.com/vullmoon10/REA-projects/blob/planning/rea-designs/docs/CHESS_SHOWDOWN.md) |
 | BOJ 문제·노트북 분석 및 로컬 채점 | [프로젝트 문서 열기](https://github.com/vullmoon10/REA-projects/blob/planning/rea-designs/docs/BOJ_APPLICATION.md) |
-| Minecraft 레드스톤·명령어 분석 | [프로젝트 문서 열기](https://github.com/vullmoon10/REA-projects/blob/planning/rea-designs/docs/MINECRAFT_APPLICATION.md) |
+| Minecraft 레드스톤·명령어 분석 | [REA 분석 문서](https://github.com/vullmoon10/REA-projects/blob/planning/rea-designs/docs/MINECRAFT_APPLICATION.md) · [E-MC-2 저장소](https://github.com/vullmoon10/E-MC-2) |
 | C2S 데이터·테크트리 역공학 | [프로젝트 문서 열기](https://github.com/vullmoon10/REA-projects/blob/planning/rea-designs/docs/C2S_APPLICATION.md) |
 
-각 링크는 해당 프로젝트의 기획 문서로 바로 이동한다. 실행 가능한 데모나 별도 배포 페이지가 확인된 경우에만 그 URL을 추가한다.
+각 링크는 해당 프로젝트의 기획 문서 또는 관련 저장소로 바로 이동한다. 실행 가능한 데모나 별도 배포 페이지가 확인된 경우에만 그 URL을 추가한다.
 
 ## 기록 원칙
 
