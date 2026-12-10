@@ -9,17 +9,20 @@ REA는 **Reverse Engineering Anything**의 약자다. 특정 앱 하나의 이�
 ## 저장소 구성
 
 ### 공통 기획
-- [프로젝트 범위와 원칙](docs/PROJECT_SCOPE.md)
-- [REA 적용 분야 전체 목록](docs/APPLICATIONS.md)
+- [프로젝트 범위와 원칙](https://github.com/vullmoon10/REA-projects/blob/planning/rea-designs/docs/PROJECT_SCOPE.md)
+- [REA 적용 분야 전체 목록](https://github.com/vullmoon10/REA-projects/blob/planning/rea-designs/docs/APPLICATIONS.md)
 
-### 게임·퍼즐 분석
-- [게임·퍼즐 분석 및 프로토타입](docs/GAME_PROTOTYPES.md)
-- [체스형 게임 — 쇼다운 및 킹 능력](docs/CHESS_SHOWDOWN.md)
+### 프로젝트 바로가기
 
-### 개별 분석 응용
-- [BOJ 문제·노트북 분석 및 로컬 채점](docs/BOJ_APPLICATION.md)
-- [Minecraft 레드스톤·명령어 분석](docs/MINECRAFT_APPLICATION.md)
-- [C2S 게임 데이터·테크트리 역공학](docs/C2S_APPLICATION.md)
+| 프로젝트 | 바로가기 |
+|---|---|
+| 게임·퍼즐 역공학 | [프로젝트 문서 열기](https://github.com/vullmoon10/REA-projects/blob/planning/rea-designs/docs/GAME_PROTOTYPES.md) |
+| 체스형 게임 / 쇼다운 | [프로젝트 문서 열기](https://github.com/vullmoon10/REA-projects/blob/planning/rea-designs/docs/CHESS_SHOWDOWN.md) |
+| BOJ 문제·노트북 분석 및 로컬 채점 | [프로젝트 문서 열기](https://github.com/vullmoon10/REA-projects/blob/planning/rea-designs/docs/BOJ_APPLICATION.md) |
+| Minecraft 레드스톤·명령어 분석 | [프로젝트 문서 열기](https://github.com/vullmoon10/REA-projects/blob/planning/rea-designs/docs/MINECRAFT_APPLICATION.md) |
+| C2S 데이터·테크트리 역공학 | [프로젝트 문서 열기](https://github.com/vullmoon10/REA-projects/blob/planning/rea-designs/docs/C2S_APPLICATION.md) |
+
+각 링크는 해당 프로젝트의 기획 문서로 바로 이동한다. 실행 가능한 데모나 별도 배포 페이지가 확인된 경우에만 그 URL을 추가한다.
 
 ## 기록 원칙
 
