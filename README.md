@@ -1,18 +1,30 @@
 # REA — Reverse Engineering Anything
 
-REA는 **Reverse Engineering Anything**의 약자다. 특정 앱 하나의 이름이 아니라, 대상의 구조와 동작을 관찰·분석하고 그 원리와 규칙을 재구성하는 프로젝트 개념이다.
+REA는 **Reverse Engineering Anything**의 약자다. 특정 앱 하나의 이름이 아니라, 여러 대상의 구조·규칙·데이터·동작을 관찰하고 분석해 원리를 재구성하는 하나의 상위 프로젝트다.
 
-> 이 브랜치는 지금까지 대화에서 확인된 REA의 방향과 개별 기획을 기록한다. 문서에 적힌 항목은 별도 표시가 없는 한 **기획/아이디어**이며, 구현 완료를 의미하지 않는다.
+이 저장소 하나에서 REA의 공통 원칙과 각 대상별 분석·응용 기획을 함께 관리한다. 대상마다 문서를 분리하되, 별도 저장소로 쪼개는 것이 기본 구조는 아니다.
 
-## 문서
+> 이 브랜치는 대화에서 확인된 기획과 아이디어를 정리한다. 문서에 별도 표시가 없는 한 구현 완료를 뜻하지 않는다.
 
+## 저장소 구성
+
+### 공통 기획
 - [프로젝트 범위와 원칙](docs/PROJECT_SCOPE.md)
-- [게임·퍼즐 분석 및 프로토타입 구상](docs/GAME_PROTOTYPES.md)
+- [REA 적용 분야 전체 목록](docs/APPLICATIONS.md)
+
+### 게임·퍼즐 분석
+- [게임·퍼즐 분석 및 프로토타입](docs/GAME_PROTOTYPES.md)
 - [체스형 게임 — 쇼다운 및 킹 능력](docs/CHESS_SHOWDOWN.md)
+
+### 개별 분석 응용
+- [BOJ 문제·노트북 분석 및 로컬 채점](docs/BOJ_APPLICATION.md)
+- [Minecraft 레드스톤·명령어 분석](docs/MINECRAFT_APPLICATION.md)
+- [C2S 게임 데이터·테크트리 역공학](docs/C2S_APPLICATION.md)
 
 ## 기록 원칙
 
-- 사용자가 확정한 규칙과 아직 정하지 않은 항목을 구분한다.
-- 미정인 세부사항을 임의로 확정하지 않는다.
-- REA의 정체성(Reverse Engineering Anything)과 REA를 적용할 개별 프로젝트를 혼동하지 않는다.
+- REA의 정식 의미는 **Reverse Engineering Anything**이다. "Real-time Evaluation Assistant"로 해석하지 않는다.
+- 공통 프로젝트와 개별 응용을 구분하되, 모두 이 REA 저장소 안에서 관리한다.
+- 확정된 내용, 아이디어, 미정 사항, 구현·검증 상태를 구분한다.
+- 사용자가 말하지 않은 기능·규칙·수치를 임의로 추가하지 않는다.
 - 실제 구현·테스트가 확인되지 않은 기능을 완료된 것으로 표현하지 않는다.
